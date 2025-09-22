@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Услуги | Иглорефлексотерапевт Наталья Ким</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="images/icon.svg" />
+    <!-- Подключаем Font Awesome для иконок -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="index.html" class="logo">Наталья Ким</a>
+          <ul class="nav-links">
+            <li><a href="about.html">О специалисте</a></li>
+            <li><a href="services.html" class="active">Услуги</a></li>
+            <li><a href="reviews.html">Отзывы</a></li>
+            <li><a href="faq.html">Вопросы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+          <button class="appointment-btn" onclick="openAppointmentForm()">
+            Записаться
+          </button>
+          <button class="menu-toggle" onclick="toggleMobileNav()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- НОВАЯ Hero-секция для заголовка -->
+    <section class="services-hero">
+      <div class="container">
+        <h1>Услуги и методики</h1>
+        <p>
+          Комплексный подход к восстановлению здоровья методами традиционной
+          китайской медицины
+        </p>
+      </div>
+    </section>
+
+    <!-- Основная секция с услугами -->
+    <section class="services-page-section">
+      <div class="container">
+        <div class="services-grid-new">
+          <!-- Service 1 -->
+          <div class="service-card-new">
+            <div class="service-icon">
+              <i class="fas fa-hand-sparkles"></i>
+            </div>
+            <div class="service-content">
+              <h3>Иглоукалывание</h3>
+              <p>
+                Классическая иглорефлексотерапия для снятия боли, улучшения
+                кровообращения и запуска процессов самовосстановления.
+              </p>
+              <ul class="service-benefits">
+                <li>Облегчение боли после первых сеансов</li>
+                <li>Улучшение подвижности суставов</li>
+                <li>Стимуляция иммунитета</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card-new">
+            <div class="service-icon">
+              <i class="fas fa-band-aid"></i>
+            </div>
+            <div class="service-content">
+              <h3>Лечение болевых синдромов</h3>
+              <p>
+                Комплексный подход к лечению головных болей, мигреней, болей в
+                спине, шее и суставах без применения лекарств.
+              </p>
+              <ul class="service-benefits">
+                <li>Избавление от хронической боли</li>
+                <li>Снижение частоты приступов мигрени</li>
+                <li>Восстановление нормального образа жизни</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card-new">
+            <div class="service-icon">
+              <i class="fas fa-spa"></i>
+            </div>
+            <div class="service-content">
+              <h3>Антистресс-терапия</h3>
+              <p>
+                Мягкие методики для снятия нервного напряжения, борьбы с
+                бессонницей, тревогой и синдромом хронической усталости.
+              </p>
+              <ul class="service-benefits">
+                <li>Нормализация сна и эмоционального фона</li>
+                <li>Повышение работоспособности</li>
+                <li>Ощущение спокойствия и ясности ума</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card-new">
+            <div class="service-icon">
+              <i class="fas fa-running"></i>
+            </div>
+            <div class="service-content">
+              <h3>Восстановление после травм</h3>
+              <p>
+                Специальные программы для ускорения реабилитации после
+                спортивных травм, операций и переломов.
+              </p>
+              <ul class="service-benefits">
+                <li>Ускорение заживления тканей</li>
+                <li>Снятие отеков и воспалений</li>
+                <li>Быстрое возвращение к активной жизни</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция Призыв к действию (CTA) -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Не уверены, какая услуга вам подойдет?</h2>
+        <p>
+          Запишитесь на первичную консультацию. Мы вместе определим причину
+          вашего недомогания и составим индивидуальный план лечения.
+        </p>
+        <button class="appointment-btn" onclick="openAppointmentForm()">
+          Записаться на консультацию
+        </button>
+      </div>
+    </section>
+
+    <!-- ОБНОВЛЕННЫЙ Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Иглорефлексотерапевт</h3>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="about.html">О специалисте</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="reviews.html">Отзывы</a></li>
+              <li><a href="faq.html">Вопросы</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span class="auto-year"></span> Иглорефлексотерапевт. Все
+            права защищены.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модальное окно (остается без изменений) -->
+    <div id="appointmentModal" class="modal">
+      <!-- ...содержимое модального окна... -->
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

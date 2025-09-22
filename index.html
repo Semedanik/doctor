@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="images/icon.svg" sizes="any" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="theme-color" content="#4A90E2" />
+    <meta name="color-scheme" content="light" />
+
+    <meta
+      name="description"
+      content="Ким Наталья Николаевна — специалист по иглорефлексотерапии в Москве. Лечение болевых синдромов, восстановление организма методами традиционной китайской медицины."
+    />
+    <meta
+      name="keywords"
+      content="иглорефлексотерапия, иглоукалывание, рефлексотерапия, китайская медицина, лечение боли, Ким Наталья Николаевна"
+    />
+    <meta name="author" content="Ким Наталья Николаевна" />
+
+    <meta
+      property="og:title"
+      content="Ким Наталья Николаевна | Иглорефлексотерапия в Москве"
+    />
+    <meta
+      property="og:description"
+      content="Профессиональная помощь при болях и хронических заболеваниях. Запись на приём к опытному специалисту."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://your-domain.ru/" />
+    <meta property="og:image" content="images/og-image.jpg" />
+
+    <title>Ким Наталья Николаевна | Иглорефлексотерапия в Москве</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Не забудьте вставить ваш API-ключ для Яндекс.Карт -->
+    <script
+      src="https://api-maps.yandex.ru/2.1/?apikey=YOUR_API_KEY&lang=ru_RU"
+      type="text/javascript"
+    ></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="index.html" class="logo">Наталья Ким</a>
+          <ul class="nav-links">
+            <li><a href="about.html">О специалисте</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="reviews.html">Отзывы</a></li>
+            <li><a href="faq.html">Вопросы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+          <button class="appointment-btn" onclick="openAppointmentForm()">
+            Записаться
+          </button>
+          <button class="menu-toggle" onclick="toggleMobileNav()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Иглорефлексотерапия в Москве</h1>
+          <p>
+            Восстановление здоровья методами традиционной китайской медицины
+          </p>
+          <button class="cta-btn" onclick="openAppointmentForm()">
+            Записаться на консультацию
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>О специалисте</h2>
+        <div class="specialist-info">
+          <div class="specialist-photo">
+            <img src="images/specialist.jpg" alt="Фото специалиста" />
+          </div>
+          <div class="specialist-details">
+            <h3>Ким Наталья Николаевна</h3>
+            <p>Стаж работы: 30 лет</p>
+            <p>
+              Специализация: Иглорефлексотерапия, традиционная китайская
+              медицина
+            </p>
+            <ul class="credentials">
+              <li>Сертифицированный специалист</li>
+              <li>Опыт работы с различными заболеваниями</li>
+              <li>Индивидуальный подход к каждому пациенту</li>
+            </ul>
+            <a href="about.html" class="read-more-btn"
+              >Подробнее о специалисте</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Услуги</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fas fa-heartbeat"></i>
+            <h3>Иглоукалывание</h3>
+            <p>
+              Классическая иглорефлексотерапия для лечения различных заболеваний
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-brain"></i>
+            <h3>Лечение болевых синдромов</h3>
+            <p>Эффективное устранение боли природными методами</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-spa"></i>
+            <h3>Традиционная китайская медицина</h3>
+            <p>Комплексный подход к восстановлению здоровья</p>
+          </div>
+        </div>
+         <div class="all-reviews-link-wrapper">
+          <a href="services.html" class="read-more-btn">Посмотреть все услуги</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секция вопросов и ответов (версия для главной) -->
+    <section id="voprosi" class="voprosi">
+      <div class="container">
+        <h2>Часто задаваемые вопросы</h2>
+        <div class="voprosi-grid">
+          <div class="voprosi-item">
+            <div class="voprosi-vopros">
+              <h3>Что такое иглорефлексотерапия и как она работает?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="voprosi-otvet">
+              <p>
+                Иглорефлексотерапия — это метод традиционной китайской медицины,
+                который предполагает введение тонких стерильных игл в
+                биологически активные точки на теле для стимуляции естественных
+                процессов восстановления организма.
+              </p>
+            </div>
+          </div>
+          <div class="voprosi-item">
+            <div class="voprosi-vopros">
+              <h3>Больно ли во время сеанса иглоукалывания?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="voprosi-otvet">
+              <p>
+                Ощущения индивидуальны, но большинство пациентов чувствуют лишь
+                лёгкое покалывание или тепло. Используются сверхтонкие иглы, что
+                делает процедуру практически безболезненной.
+              </p>
+            </div>
+          </div>
+          <div class="voprosi-item">
+            <div class="voprosi-vopros">
+              <h3>Есть ли противопоказания к иглоукалыванию?</h3>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="voprosi-otvet">
+              <p>
+                Да, существуют противопоказания, такие как онкологические и
+                острые инфекционные заболевания. Перед началом лечения
+                проводится обязательная консультация для исключения всех рисков.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="all-reviews-link-wrapper">
+          <a href="faq.html" class="read-more-btn"
+            >Найти ответ на свой вопрос</a
+          >
+        </div>
+
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2>Что говорят пациенты</h2>
+          <p>Истории людей, которым я смогла помочь восстановить здоровье</p>
+        </div>
+        <div class="reviews-slider-container">
+          <div class="reviews-slider">
+            <div class="review-card-main">
+              <div class="review-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">
+                Несколько лет мучилась от болей в спине. После курса иглотерапии
+                чувствую себя совершенно другим человеком! Наконец-то могу жить
+                без постоянной боли. Огромное спасибо Наталье Николаевне!
+              </p>
+              <div class="review-footer">
+                <div class="reviewer-name">Анна М.</div>
+                <span class="review-tag">Лечение: Боль в спине</span>
+              </div>
+            </div>
+            <div class="review-card-main">
+              <div class="review-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">
+                Обратился с хроническими головными болями, от которых не спасали
+                таблетки. Уже после нескольких сеансов приступы стали реже и
+                слабее. Это настоящее спасение. Очень рекомендую!
+              </p>
+              <div class="review-footer">
+                <div class="reviewer-name">Сергей К.</div>
+                <span class="review-tag">Лечение: Мигрень</span>
+              </div>
+            </div>
+            <div class="review-card-main">
+              <div class="review-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">
+                Пришла в состоянии постоянного стресса и с плохим сном. Курс
+                иглоукалывания помог мне расслабиться и наладить сон. Появилось
+                больше энергии и спокойствия. Просто волшебство!
+              </p>
+              <div class="review-footer">
+                <div class="reviewer-name">Елена В.</div>
+                <span class="review-tag">Лечение: Бессонница и стресс</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="all-reviews-link-wrapper">
+          <a href="reviews.html" class="read-more-btn">Читать все отзывы</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="contact-info">
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <a href="tel:+79263498206" class="phone-link">
+                +7 926 349-82-06
+              </a>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p>doctor@your-domain.ru</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>
+                г. Москва, м. Добрынинская<br />ул. Люсиновская, д. 36, стр. 1,
+                подъезд 1
+              </p>
+            </div>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-telegram"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <a
+              href="contacts.html"
+              class="read-more-btn"
+              style="margin-top: 20px"
+            >
+              Подробная схема проезда и часы работы
+            </a>
+          </div>
+          <div class="map">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?ll=37.621189%2C55.723050&z=17&pt=37.621226%2C55.723155%2Cpm2dbl"
+              width="100%"
+              height="400"
+              frameborder="0"
+              allowfullscreen="true"
+              style="
+                border: none;
+                border-radius: 12px;
+                box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+              "
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Иглорефлексотерапевт</h3>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="about.html">О специалисте</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="reviews.html">Отзывы</a></li>
+              <li><a href="faq.html">Вопросы</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span class="auto-year"></span> Иглорефлексотерапевт. Все
+            права защищены.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модальное окно записи -->
+    <div id="appointmentModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeAppointmentForm()">&times;</span>
+        <h2>Записаться на приём</h2>
+        <form id="appointmentForm" onsubmit="submitAppointment(event)">
+          <div class="form-group">
+            <label for="name">Имя:</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон:</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+          <div class="form-group">
+            <label>Предпочтительное время:</label>
+            <div class="time-slots">
+              <label class="time-slot">
+                <input type="radio" name="time-slot" value="morning" />
+                <span>Утро (9:00 - 12:00)</span>
+              </label>
+              <label class="time-slot">
+                <input type="radio" name="time-slot" value="afternoon" />
+                <span>День (12:00 - 15:00)</span>
+              </label>
+              <label class="time-slot">
+                <input type="radio" name="time-slot" value="evening" />
+                <span>Вечер (15:00 - 19:00)</span>
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="images/icon.svg" sizes="any" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Контактная информация, адрес и схема проезда к кабинету врача-иглоре-флексотерапевта Ким Натальи Николаевны в Москве."
+    />
+    <title>Контакты и запись | Иглорефлексотерапевт Наталья Ким</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contacts.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="index.html" class="logo">Наталья Ким</a>
+          <ul class="nav-links">
+            <li><a href="about.html">О специалисте</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="reviews.html">Отзывы</a></li>
+            <li><a href="faq.html">Вопросы</a></li>
+            <li><a href="contacts.html" class="active">Контакты</a></li>
+          </ul>
+          <!-- Кнопка ведет напрямую в WhatsApp -->
+          <a
+            href="https://wa.me/79263498206?text=Здравствуйте,%20хочу%20записаться%20на%20приём."
+            class="appointment-btn"
+            target="_blank"
+            >Записаться</a
+          >
+          <button class="menu-toggle" onclick="toggleMobileNav()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contacts Hero -->
+    <section class="contacts-hero">
+      <div class="container">
+        <h1>Контакты и запись на приём</h1>
+        <p>Выберите удобный способ для связи и запланируйте ваш визит</p>
+      </div>
+    </section>
+
+    <!-- Main Contacts Section -->
+    <section class="contacts-page-section">
+      <div class="container">
+        <div class="contacts-wrapper-new">
+          <!-- Левая колонка с основной информацией -->
+          <div class="main-contact-info">
+            <h3>Способы связи</h3>
+            <p class="contact-subtitle">
+              Для записи на приём или консультации, пожалуйста, воспользуйтесь
+              WhatsApp — это самый быстрый способ получить ответ.
+            </p>
+
+            <a
+              href="https://wa.me/79263498206?text=Здравствуйте,%20хочу%20записаться%20на%20приём."
+              class="contact-card whatsapp"
+              target="_blank"
+            >
+              <i class="fab fa-whatsapp"></i>
+              <div class="contact-card-text">
+                <strong>Написать в WhatsApp</strong>
+                <span>Отвечаю в течение часа</span>
+              </div>
+              <i class="fas fa-arrow-right arrow-icon"></i>
+            </a>
+
+            <a
+              href="https://t.me/YOUR_TELEGRAM_USERNAME"
+              class="contact-card telegram"
+              target="_blank"
+            >
+              <i class="fab fa-telegram-plane"></i>
+              <div class="contact-card-text">
+                <strong>Написать в Telegram</strong>
+                <span>Альтернативный способ связи</span>
+              </div>
+              <i class="fas fa-arrow-right arrow-icon"></i>
+            </a>
+
+            <div class="contact-card phone">
+              <i class="fas fa-phone-alt"></i>
+              <div class="contact-card-text">
+                <strong>Позвонить по телефону</strong>
+                <a href="tel:+79263498206" class="phone-number"
+                  >+7 926 349-82-06</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Правая колонка с адресом и часами работы -->
+          <div class="secondary-contact-info">
+            <h3>Адрес и часы работы</h3>
+            <div class="info-block">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="info-block-text">
+                <h4>Адрес кабинета</h4>
+                <p>
+                  г. Москва, м. Добрынинская, ул. Люсиновская, д. 36, стр. 1,
+                  подъезд 1
+                </p>
+              </div>
+            </div>
+            <div class="info-block">
+              <i class="fas fa-clock"></i>
+              <div class="info-block-text">
+                <h4>Часы приёма</h4>
+                <p>
+                  Пн-Пт: 09:00 – 19:00<br />Сб: 10:00 - 15:00<br />Вс: Выходной
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="container">
+        <h2>Как добраться</h2>
+        <div class="map-full">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?ll=37.621189%2C55.723050&z=17&pt=37.621226%2C55.723155%2Cpm2dbl"
+            width="100%"
+            height="450"
+            frameborder="0"
+            allowfullscreen="true"
+            style="border: 0"
+          ></iframe>
+        </div>
+        <div class="directions">
+          <h3>Подробная схема проезда</h3>
+          <p>
+            <strong>От м. Добрынинская (2 минуты пешком):</strong> Выход из
+            метро №1. Пройдите прямо 150 метров по Люсиновской улице. Здание
+            будет по левую руку. Вход в первый подъезд, далее по указателям.
+          </p>
+          <p>
+            <strong>На автомобиле:</strong> Удобный подъезд с Садового кольца.
+            Городская парковка находится вдоль Люсиновской улицы.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Иглорефлексотерапевт</h3>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="about.html">О специалисте</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="reviews.html">Отзывы</a></li>
+              <li><a href="faq.html">Вопросы</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span class="auto-year"></span> Иглорефлексотерапевт. Все
+            права защищены.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модальное окно записи больше не нужно -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Sitemap: https://your-domain.ru/sitemap.xml
+
+# Disallow admin and service pages
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /admin/ 

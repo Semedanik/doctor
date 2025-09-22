@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="images/icon.svg" sizes="any" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="theme-color" content="#4A90E2" />
+    <meta name="color-scheme" content="light" />
+
+    <meta
+      name="description"
+      content="Подробная информация о враче-рефлексотерапевте Ким Наталье Николаевне. Образование, опыт работы, сертификаты и подход к лечению."
+    />
+    <meta
+      name="keywords"
+      content="о враче, биография, образование, Ким Наталья Николаевна, рефлексотерапевт, опыт работы"
+    />
+    <meta name="author" content="Ким Наталья Николаевна" />
+
+    <meta
+      property="og:title"
+      content="О специалисте | Ким Наталья Николаевна"
+    />
+    <meta
+      property="og:description"
+      content="Профессиональная биография, образование и квалификация врача-рефлексотерапевта Ким Натальи Николаевны."
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://your-domain.ru/about.html" />
+    <meta property="og:image" content="images/og-image.jpg" />
+
+    <title>О специалисте | Ким Наталья Николаевна</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header (без изменений) -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="index.html" class="logo">Наталья Ким</a>
+          <ul class="nav-links">
+            <li><a href="about.html">О специалисте</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="reviews.html">Отзывы</a></li>
+            <li><a href="faq.html">Вопросы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+          <button class="appointment-btn" onclick="openAppointmentForm()">
+            Записаться
+          </button>
+          <button class="menu-toggle" onclick="toggleMobileNav()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Specialist Hero Section -->
+    <section class="specialist-hero">
+      <div class="container">
+        <div class="specialist-hero-content">
+          <div class="specialist-hero-image">
+            <img src="images/specialist.jpg" alt="Фото специалиста" />
+          </div>
+          <div class="specialist-hero-info">
+            <h1>Ким Наталья Николаевна</h1>
+            <!-- ИЗМЕНЕНО: Добавлена цитата для личного контакта -->
+            <p class="specialist-title">
+              Моя цель — не просто снять симптом, а найти и устранить причину
+              заболевания, используя мудрость традиционной медицины и
+              современные знания для восстановления гармонии вашего организма
+            </p>
+
+            <div class="specialist-stats">
+              <div class="stat-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span>30+ лет опыта</span>
+              </div>
+              <div class="stat-item">
+                <i class="fas fa-user-md"></i>
+                <span>1000+ пациентов</span>
+              </div>
+              <div class="stat-item">
+                <i class="fas fa-certificate"></i>
+                <span>Высшая категория</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ИЗМЕНЕНО: Секция образования полностью переработана для ясности и хронологии -->
+    <section class="education">
+      <div class="container">
+        <h2>Образование и повышение квалификации</h2>
+        <div class="timeline">
+          <!-- Шаг 1: Базовое образование -->
+          <div class="timeline-item">
+            <div class="timeline-date">1995</div>
+            <div class="timeline-content">
+              <h3>Орское медицинское училище</h3>
+              <p>
+                Диплом по специальности "Сестринское дело", квалификация
+                "Медицинская сестра".
+              </p>
+            </div>
+          </div>
+
+          <!-- Шаг 2: Специализация (пример, замените на реальные данные) -->
+          <div class="timeline-item">
+            <div class="timeline-date">2005</div>
+            <div class="timeline-content">
+              <h3>Институт традиционной восточной медицины, г. Москва</h3>
+              <p>
+                Профессиональная переподготовка по специальности
+                "Рефлексотерапия".
+              </p>
+            </div>
+          </div>
+
+          <!-- Шаг 3: Высшее образование -->
+          <div class="timeline-item">
+            <div class="timeline-date">2024</div>
+            <div class="timeline-content">
+              <h3>Медицинский университет «Реавиз», г. Самара</h3>
+              <p>Диплом врача по специальности "Лечебное дело".</p>
+            </div>
+          </div>
+
+          <!-- Шаг 4: Повышение квалификации (пример, замените на реальные данные) -->
+          <div class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div class="timeline-content">
+              <h3>
+                Российская медицинская академия непрерывного профессионального
+                образования
+              </h3>
+              <p>
+                Повышение квалификации по программе "Лечение болевых синдромов
+                методами рефлексотерапии".
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates">
+      <div class="container">
+        <h2>Сертификаты и дипломы</h2>
+        <div class="certificates-grid">
+          <div class="certificate-card">
+            <img
+              src="images/certificate1.jpg"
+              alt="Сертификат 1"
+              onclick="openCertificate(this.src)"
+            />
+            <!-- ИЗМЕНЕНО: Более конкретная подпись -->
+            <p>Сертификат специалиста по рефлексотерапии (2020 г.)</p>
+          </div>
+          <div class="certificate-card">
+            <img
+              src="images/certificate2.jpg"
+              alt="Сертификат 2"
+              onclick="openCertificate(this.src)"
+            />
+            <!-- ИЗМЕНЕНО: Более конкретная подпись -->
+            <p>
+              Удостоверение о повышении квалификации "Современные аспекты
+              неврологии" (2022 г.)
+            </p>
+          </div>
+          <!-- Добавьте больше сертификатов по необходимости -->
+        </div>
+      </div>
+    </section>
+
+    <section class="experience">
+      <div class="container">
+        <h2>Мой путь в профессии</h2>
+        <div class="experience-path">
+          <!-- Элемент 1: Традиции -->
+          <div class="path-item">
+            <div class="path-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <div class="path-text">
+              <h4>Семейные традиции</h4>
+              <p>
+                Я работаю по профессии давно и вдумчиво, поскольку она
+                передаётся в нашей семье из поколения в поколение по папиной
+                линии. В раннем детстве я познакомилась с иголками и уже в 5 лет
+                знала практически все биологически активные точки.
+              </p>
+            </div>
+          </div>
+
+          <!-- Элемент 2: Мастерство -->
+          <div class="path-item">
+            <div class="path-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="path-text">
+              <h4>Освоение мастерства</h4>
+              <p>
+                В 10 лет я уже отточила технику и глубину введения иглы. Кстати,
+                изготовление иголок — это отдельная наука, которая так же
+                передаётся в нашей семье с VI века. Буквально все в игле: длина,
+                форма и угол заточки — имеют большое значение. Моими первыми
+                пациентами в 14 лет стали мои дорогие родители. Спасибо, что
+                доверились мне!
+              </p>
+            </div>
+          </div>
+
+          <!-- Элемент 3: Подход -->
+          <div class="path-item">
+            <div class="path-icon">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <div class="path-text">
+              <h4>Подход к лечению</h4>
+              <p>
+                Мой многолетний опыт, помноженный на знания, которые
+                передавались веками, позволяет мне не просто следовать
+                протоколам, а чувствовать каждого пациента, подбирая
+                индивидуальную схему лечения для достижения максимального
+                результата.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- НОВЫЙ БЛОК: Секция с призывом к действию -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Готовы начать путь к здоровью?</h2>
+        <p>
+          Запишитесь на первичную консультацию, чтобы обсудить вашу ситуацию и
+          составить индивидуальный план лечения.
+        </p>
+        <button class="appointment-btn" onclick="openAppointmentForm()">
+          Записаться на консультацию
+        </button>
+      </div>
+    </section>
+
+    <!-- Модальные окна и футер (без изменений) -->
+
+    <!-- Appointment Modal -->
+    <div id="appointmentModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn" onclick="closeAppointmentForm()">&times;</span>
+        <h2>Записаться на приём</h2>
+        <form id="appointmentForm" onsubmit="submitAppointment(event)">
+          <div class="form-group">
+            <label for="name">Имя:</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон:</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+          <div class="form-group">
+            <label for="time">Предпочтительное время:</label>
+            <input type="datetime-local" id="time" name="time" />
+          </div>
+          <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Certificate Modal -->
+    <div id="certificateModal" class="modal">
+      <div class="modal-content certificate-modal-content">
+        <span class="close-btn" onclick="closeCertificate()">&times;</span>
+        <img id="certificateImage" src="" alt="Сертификат" />
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Иглорефлексотерапевт</h3>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="about.html">О специалисте</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="reviews.html">Отзывы</a></li>
+              <li><a href="faq.html">Вопросы</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Иглорефлексотерапевт. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

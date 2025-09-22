@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Отзывы пациентов о лечении методами иглорефлексотерапии у врача Ким Натальи Николаевны."
+    />
+    <title>Отзывы | Иглорефлексотерапевт Наталья Ким</title>
+    <link rel="icon" href="images/icon.svg" sizes="any" />
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/reviews.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <a href="index.html" class="logo">Наталья Ким</a>
+          <ul class="nav-links">
+            <li><a href="about.html">О специалисте</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="reviews.html" class="active">Отзывы</a></li>
+            <li><a href="faq.html">Вопросы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+          <button class="appointment-btn" onclick="openAppointmentForm()">
+            Записаться
+          </button>
+          <button class="menu-toggle" onclick="toggleMobileNav()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Reviews Hero -->
+    <section class="reviews-hero">
+      <div class="container">
+        <h1>Отзывы пациентов</h1>
+        <p>Узнайте, как иглорефлексотерапия помогла другим людям</p>
+      </div>
+    </section>
+
+    <!-- Reviews Grid -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Анна М.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                После курса иглоукалывания значительно улучшилось общее
+                самочувствие. Боли в спине, беспокоившие меня несколько лет,
+                практически исчезли. Очень благодарна за профессионализм и
+                внимательное отношение!
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Боли в спине</span>
+              <span class="tag">Иглоукалывание</span>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Светлана И.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Я сама и мой муж обращаемся за помощью в случае повышения
+                давления, больных желудков или защемления нервов. Также я
+                проходила лечение при синдроме хронической усталости. Все это
+                легко убирается несколькими курсами. Спасибо Наталье за ее
+                внимательность и отзывчивость.
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Хроническая усталость</span>
+              <span class="tag">Повышенное давление</span>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Сергей В.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Обратился с хронической мигренью. После нескольких сеансов
+                частота приступов значительно снизилась. Спасибо за
+                индивидуальный подход и эффективное лечение!
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Мигрень</span>
+              <span class="tag">Головные боли</span>
+            </div>
+          </div>
+
+          <!-- Review 4 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Елена П.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Прошла курс лечения бессонницы. Результат заметен уже после
+                первых сеансов. Сон стал глубже и качественнее. Рекомендую!
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Бессонница</span>
+              <span class="tag">Нарушения сна</span>
+            </div>
+          </div>
+
+          <!-- Review 5 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Михаил Д.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Замечательный специалист! Помогла справиться с хроническими
+                болями в шее и плечах. Очень внимательный подход и подробные
+                объяснения во время лечения.
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Боли в шее</span>
+              <span class="tag">Остеохондроз</span>
+            </div>
+          </div>
+
+          <!-- НОВЫЙ ОТЗЫВ 6 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Ольга В.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Много лет мучилась с болью в колене, врачи предлагали только
+                обезболивающие. Наталья Николаевна сотворила чудо! Боль ушла, я
+                снова могу гулять без дискомфорта. Очень рекомендую.
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Боль в суставах</span>
+              <span class="tag">Артроз</span>
+            </div>
+          </div>
+
+          <!-- НОВЫЙ ОТЗЫВ 7 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Виктор С.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Пришел в состоянии постоянного стресса из-за работы. Уже после
+                нескольких сеансов почувствовал невероятное спокойствие и
+                ясность ума. Стал лучше спать. Огромное спасибо!
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Стресс</span>
+              <span class="tag">Тревожность</span>
+            </div>
+          </div>
+
+          <!-- НОВЫЙ ОТЗЫВ 8 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Дмитрий П.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Каждую весну страдал от сезонной аллергии. Прошел
+                профилактический курс иглоукалывания зимой и весной впервые за
+                много лет дышу свободно! Не ожидал такого эффекта.
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Аллергия</span>
+              <span class="tag">Профилактика</span>
+            </div>
+          </div>
+
+          <!-- НОВЫЙ ОТЗЫВ 9 -->
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-info">
+                <div class="reviewer-details">
+                  <h3>Максим Г.</h3>
+                </div>
+              </div>
+            </div>
+            <div class="review-content">
+              <p>
+                Не было какой-то конкретной жалобы, просто чувствовал постоянную
+                усталость и упадок сил. Курс иглотерапии буквально
+                'перезагрузил' мой организм. Появилось много энергии и бодрости.
+              </p>
+            </div>
+            <div class="review-tags">
+              <span class="tag">Упадок сил</span>
+              <span class="tag">Общее оздоровление</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <h3>Иглорефлексотерапевт</h3>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="about.html">О специалисте</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="reviews.html">Отзывы</a></li>
+              <li><a href="faq.html">Вопросы</a></li>
+              <li><a href="articles.html">Статьи</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Иглорефлексотерапевт. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
